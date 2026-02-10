@@ -24,14 +24,14 @@ python main.py <source> [destination] [--benchmark] [-x] [--level LEVEL]
 python3 main.py text.txt --benchmark
 ```
 #### Результат:
-![alt text](pictures/pic1.png)
+![alt text](pictures/1.png)
 
 ### Распаковка файла:
 ```bash
 python3 main.py text.txt.zst --benchmark
 ```
 #### Результат:
-![alt text](pictures/pic2.png)
+![alt text](pictures/2.png)
 
 ### Архивация директории:
 ```bash
@@ -39,7 +39,7 @@ python3 main.py my_folder --benchmark
 ```
 
 #### Результат:
-![alt text](pictures/pic3.png)
+![alt text](pictures/3.png)
 
 ### Распаковка директории:
 ```bash
@@ -47,7 +47,7 @@ python3 main.py my_folder.tar.zst --benchmark
 ```
 
 #### Результат:
-![alt text](pictures/pic4.png)
+![alt text](pictures/4.png)
 
 ## Структура проекта:
 
